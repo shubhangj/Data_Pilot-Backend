@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gap-analysis-464608",
+  "private_key_id": "1c77e4321ca4a3147cc60e5e71082f45727ae7ab",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDElPpX4w7Bf/3A\nQ2bDEtoH6ZUJE3LH3FMAsCuhF5QoclwGgrndsRnC/BxVY2Y7Jvg8ENA+UercJ/Ej\nZnFR8t4Jy75Elh9jX/b+rsPZv+vLLWDVt9WAmsBM3sDxr8q86HMWR/j1tvGQYEug\nZ5hAVBAbibDZyVdC4/TO4EchSUGw5yLN3UM+v7IX+PjpPLMUxZxVbl8ajUd5GgLA\nH0s0AahHQH3NztnmWNlhro1LkjhyLk/VsWRBsGZafZ9nxC1U1lo4VP+KsaOFwF0O\n9q74qU+dFMqpS3VSYsc0VwwK+1dt0Jbvd4bjMah1D+d9N4Pov/GphFr4qdM1Z8H9\n7V6HI6TTAgMBAAECggEADE/KSAPT8kF6Wna+Mlx1ZEZ4S4u4xhSh7CqcaOfpowja\ng5vfWSeU1fXlLmHdzrmXlWd2K1kFDQnBW/a4BSphRprIjVIboCUr+nJmmLYg5eYv\nKONtDzNh9M6Epf5dA6zJPG2AhZ8SDPlC80ZZrjm1kovylAk8mlddhzFbsxV79EDB\nfzwdeff0UW9e6Bd041IEBtE6ov9ewNgiBfBpHOZkzmKgt+EJfCTHKdUi1C6wzP4f\nHLo0IOA7Afvz+hrTHdaqVBMH2iVkclgsJQRo5TcEsG0+bUL+eOWltXQf2/JFjfhn\nJn662C7/npsgnRDl42kCaoeZp3SsQeclOj1eTlIfQQKBgQDgc0lrQJr0zmljiIlU\nvTk0fTtunD2+4M26qKQ4TauAnWWtZMEArpDT1HIOPSS7GcM1JLdSnCyAUNNUdhY5\n6oIPJb1ICgGHwpAZ8Vwvtgnz9GW2tzZX/OhxnRxhyQShkFDsiAiIt5ot1huY16YR\nSu1sCcOcCaozUwKiCrAdzhpBQQKBgQDgNt0FvIC31jnVd0GTHxPySVLAVEXBxn2Q\nCBxMas+rzzAJeqBthho0+kXHitMXo4RzjDCPAaU2M6SelFK4Vxn/Xvlkyc1avfEk\n0qlwuFox77poRTI6H+zfDJb8NUtY4wVpa5azpJG41DwNBVZiuVWKzGDG+dSjT1zK\nSpVRNUCNEwKBgQDca1tmoIOMdki5HpT/SvSqv3FmJrncghiHfqYHRP9vxyLbLV78\ntHI2FSQNJ66yr5Is1mnSDt0FBlsDTxR0vAANsBo6bNkj4cZyM708faE4moJo9XPA\n5PXA3XHJ9gc+QuO15cG7wdL/wIxJhT3pLZQLzWr0CenDjXnAeI6MNqNCAQKBgAR9\nFK+otmr3vvCnEoj/dkbDcQSoqzzV3G2lu+tLuByYaT3HVq7aoGuvFvaHsPIoM96c\nT9yNC+Gp5wHFtmI6XCrgm92IrLPEWa+DCCFZj3Swd+red8LyIKvWdK9X4cpFwTX7\nEWlHQiORHCKmmLQhQbUlokpZdghO7myeUZ7ukfxBAoGAJBmQUCu8+cRcjwKL5dIe\nvpnST3DCFNkhPEqyAJ+PQqKJdsV3z/KIaJEbWq2XUOmL7B3+SSL9oUK+5jxKQpVT\nTADCEVj/4iHavpBIho1NIsddL8M/VAc+ijAF56urlsLJBIQvaURiQQkO3PsRp9am\nYyGhI9Y4kCp4hXGqmsRj084=\n-----END PRIVATE KEY-----\n",
+  "client_email": "script-writer@gap-analysis-464608.iam.gserviceaccount.com",
+  "client_id": "106387228787389758084",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/script-writer%40gap-analysis-464608.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
